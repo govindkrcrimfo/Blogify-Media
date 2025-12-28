@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("config")
 public class ConfigController {
 
-    @GetMapping("/testMsg")
+    @GetMapping("/msg")
     public  String getConfigMsg(){
         return " Thanks for requestion config service , I am ready to serve you ";
     }

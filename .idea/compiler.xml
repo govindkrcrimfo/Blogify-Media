@@ -9,6 +9,7 @@
         <module name="api_gateway_service" />
         <module name="auth_service" />
         <module name="config-service" />
+        <module name="user-service" />
         <module name="service_registry" />
       </profile>
     </annotationProcessing>
@@ -19,6 +20,7 @@
       <module name="auth_service" options="-parameters" />
       <module name="config-service" options="-parameters" />
       <module name="service_registry" options="-parameters" />
+      <module name="user-service" options="-parameters" />
     </option>
   </component>
 </project>

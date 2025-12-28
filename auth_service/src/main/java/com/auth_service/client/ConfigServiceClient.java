@@ -9,6 +9,6 @@ import org.springframework.web.bind.annotation.GetMapping;
 
 public interface ConfigServiceClient {
 
-    @GetMapping("/config/testMsg")
+    @GetMapping("/config/msg")
     public  String getConfigMsg();
 }
